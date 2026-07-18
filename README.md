@@ -11,3 +11,4 @@ em múltiplas versões do Python a cada push/PR na branch `main`.
 pip install -r requirements.txt
 pytest -v
 ```
+# teste de bloqueio de push direto
