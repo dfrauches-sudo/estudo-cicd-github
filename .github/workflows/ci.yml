@@ -17,6 +17,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Saudação (demonstração de secret mascarado)
+        env:
+          NOME: ${{ secrets.SAUDACAO_NOME }}
+        run: echo "Olá, $NOME! Este valor veio de um secret."
+
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
