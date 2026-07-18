@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "calculadora-estudo-cicd"
+version = "0.1.0"
+description = "Projeto de pratica de CI/CD com GitHub Actions"
+requires-python = ">=3.11"
+
+[tool.setuptools]
+py-modules = ["calculadora"]
